@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+layers_dir="$1"
+plan_path="$2"
+app_dir="${3:-.}"
+
+cat > "${layers_dir}/launch.toml" <<'TOML'
+[[processes]]
+type = "web"
+command = ["node"]
+args = ["server.js"]
+default = true
+TOML
+
+echo "system-node buildpack: node=$(node -v)"

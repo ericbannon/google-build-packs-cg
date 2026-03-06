@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Always participate.
+# If you want to restrict later, add checks for server.js/package.json here.
+exit 0

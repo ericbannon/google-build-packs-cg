@@ -1,0 +1,9 @@
+api = "0.10"
+
+[buildpack]
+id = "example.system-node"
+version = "0.0.3"
+name = "System Node (no download)"
+
+[[stacks]]
+id = "io.buildpacks.stacks.cg-node"

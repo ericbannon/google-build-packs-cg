@@ -1,0 +1,15 @@
+{
+  "name": "node-buildpacks-demo",
+  "version": "1.0.0",
+  "description": "Node app built with Google Buildpacks and Chainguard runtime",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pino": "^9.0.0",
+    "dotenv": "^16.4.0"
+  }
+}
